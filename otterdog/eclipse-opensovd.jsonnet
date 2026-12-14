@@ -524,5 +524,36 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
         "socketcand"
       ],
     },
+    orgs.newRepo('flatbuffers') {
+      allow_merge_commit: false,
+      allow_rebase_merge: true,
+      allow_squash_merge: true,
+      allow_update_branch: false,
+      default_branch: "master",
+      delete_branch_on_merge: true,
+      dependabot_alerts_enabled: true,
+      dependabot_security_updates_enabled: true,
+      forked_repository: "google/flatbuffers",
+      fork_default_branch_only: true,
+      has_discussions: false,
+      has_issues: true,
+      has_projects: false,
+      has_wiki: false,
+      code_scanning_default_setup_enabled: true,
+      description: "Patched Flatbuffers for OpenSOVD",
+      rulesets: [
+        orgs.newRepoRuleset('master') {
+          include_refs+: [
+            "refs/heads/master"
+          ],
+          required_pull_request+: default_review_rule,
+        },
+      ],
+      topics+: [
+        "automotive",
+        "opensovd",
+        "serialization",
+      ],
+    },
   ],
 }
