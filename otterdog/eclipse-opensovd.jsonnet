@@ -23,7 +23,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
   _repositories+:: [
     orgs.newRepo('website') {
       allow_merge_commit: false,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_rebase_merge: true,
       allow_update_branch: false,
       delete_branch_on_merge: false,
@@ -33,7 +33,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('.github') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       has_discussions: false,
@@ -53,7 +53,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('opensovd') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -79,7 +79,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('fault-lib') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -102,7 +102,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('odx-converter') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -144,7 +144,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('classic-diagnostic-adapter') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -198,7 +198,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('opensovd-core') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -235,7 +235,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('cpp-bindings') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -271,7 +271,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('uds2sovd-proxy') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -307,7 +307,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('dlt-tracing-lib') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -331,7 +331,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('demo') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -355,7 +355,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('cicd-workflows') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -378,7 +378,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('mdd-ui') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -421,7 +421,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('mbedtls-rs') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -457,7 +457,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('cda-addons') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -487,7 +487,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('cand-relay') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       delete_branch_on_merge: true,
       dependabot_alerts_enabled: true,
@@ -527,7 +527,7 @@ orgs.newOrg('automotive.opensovd', 'eclipse-opensovd') {
     orgs.newRepo('flatbuffers') {
       allow_merge_commit: false,
       allow_rebase_merge: true,
-      allow_squash_merge: true,
+      allow_squash_merge: false,
       allow_update_branch: false,
       default_branch: "master",
       delete_branch_on_merge: true,
